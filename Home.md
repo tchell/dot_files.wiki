@@ -10,6 +10,7 @@ xorg, wm (i3, xfce), vim
 - GRUB_DEFAULT=<0,1,2,saved>
 - GRUB_SAVEDEFAULT=<true,false>  
 - GRUB_TIMEOUT=<seconds>  
+- then `sudo update-grub`
 
 Edit $HOME directories  
 Desktop -> dev  
